@@ -25,6 +25,7 @@ os.execv(
         "streamlit",
         "run",
         str(BASE_DIR / "app.py"),
+        "--global.developmentMode=false",
         f"--server.port={port}",
         "--server.address=0.0.0.0",
         "--server.headless=true",
