@@ -1,0 +1,16 @@
+.git/
+.gitignore
+.env
+.env.*
+!.env.example
+.next/cache/
+node_modules/.cache/
+.cache/
+.turbo/
+coverage/
+*.map
+*.d.ts
+*.tsbuildinfo
+*.log
+README.md
+scripts/

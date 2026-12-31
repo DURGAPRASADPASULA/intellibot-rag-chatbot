@@ -1,0 +1,26 @@
+{
+  "name": "code-a-nova-intellebot",
+  "version": "1.0.0",
+  "description": "Month 1 Internship Project: IntelleBot — Context-Aware Hybrid RAG Chatbot for Code-A-Nova with live document ingestion, multi-turn query reformulation, citation grounding, and retrieval trace inspector.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check data/corpus.js && node --check lib/rag.js && node --check lib/validators.js && node --check public/js/app.js && node --check public/js/cards.js && node --check public/js/markdown.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "rag",
+    "chatbot",
+    "context-aware",
+    "bm25",
+    "vector-search",
+    "hybrid-retrieval",
+    "code-a-nova",
+    "intellebot",
+    "internship"
+  ],
+  "license": "MIT"
+}
