@@ -1,0 +1,11 @@
+# Lightweight runtime dependencies for fast, zero-build Cloud Run hosting (<250 MiB).
+# Keeps genuine PyMuPDF PDF parsing, Streamlit UI, LangChain text-splitting/core,
+# python-dotenv config, OpenAI/HuggingFace REST clients, and fast cosine vector search.
+# For local GPU/ChromaDB/SentenceTransformers/RAGAS execution, install requirements.txt.
+streamlit==1.44.1
+python-dotenv>=1.0.1
+pymupdf==1.25.5
+numpy>=1.26.0,<2.3.0
+requests>=2.32.0
+langchain-text-splitters>=0.3.0,<1.0.0
+langchain-core>=0.3.0,<1.0.0

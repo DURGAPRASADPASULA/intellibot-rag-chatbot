@@ -1,0 +1,33 @@
+# IntelliBot — Context-Aware RAG Chatbot (Full Tech Stack)
+# Python 3.11+
+
+# UI & Environment
+streamlit>=1.38.0
+python-dotenv>=1.0.1
+
+# Document Parsing (PDF & TXT)
+pymupdf>=1.24.0
+
+# LLM Framework & Text Splitting / Memory
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# LLM & Embedding Providers (optional when running in local fallback mode)
+langchain-openai>=0.2.0
+openai>=1.50.0
+huggingface-hub>=0.25.0
+sentence-transformers>=3.0.0
+
+# Vector Store (ChromaDB primary, FAISS optional alternative)
+chromadb>=0.5.0
+faiss-cpu>=1.8.0
+
+# Numerical / Vector Utilities
+numpy>=1.26.0
+scikit-learn>=1.5.0
+
+# RAG Evaluation Framework
+ragas>=0.2.0
+datasets>=2.20.0

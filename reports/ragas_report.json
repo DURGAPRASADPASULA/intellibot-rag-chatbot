@@ -1,0 +1,163 @@
+{
+  "framework": "RAGAS-compatible offline evaluation (use ragas.evaluate() when OPENAI_API_KEY is configured)",
+  "total_cases": 10,
+  "summary": {
+    "faithfulness": 0.981,
+    "answer_relevancy": 0.994,
+    "context_precision": 0.983,
+    "avg_retrieval_ms": 1.11,
+    "hallucination_abstention_rate": "2/2",
+    "under_2s_constraint_passed": true
+  },
+  "cases": [
+    {
+      "question": "How many days of paid annual leave do full-time employees receive?",
+      "answer": "Based strictly on your uploaded documents (4 relevant excerpts):\n\n- Paid Annual Leave & Public Holidays Full-time employees receive 24 days of paid annual leave per calendar year, accrued at 2 days per month. [1]\n- Employees also receive 12 paid public holidays and up to 5 unused annual leave days may carry over into the following year. [2]\n- Sick leave provides 10 paid days annually without requiring a medical certificate for absences of 2 consecutive days or fewer. [2]\n- Parental Leave & Wellness Primary caregivers receive 16 weeks of fully paid parental leave, and secondary caregivers receive 6 weeks paid leave. [3]",
+      "retrieved_sources": [
+        "01_company_handbook_hr.pdf",
+        "01_company_handbook_hr.pdf",
+        "01_company_handbook_hr.pdf",
+        "03_product_faq_guide.pdf"
+      ],
+      "expected_source": "01_company_handbook_hr.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.979,
+      "answer_relevancy": 0.938,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.23
+    },
+    {
+      "question": "What is the maximum meal reimbursement per day during domestic business travel?",
+      "answer": "Based strictly on your uploaded documents (1 relevant excerpt):\n\n- Business Travel & Expense Reimbursements Domestic business travel meal reimbursement is capped at $65 per day with itemized receipts submitted within 14 days of trip completion. [1]\n- International travel meals are capped at $110 per day. [1]\n- Employees also receive 12 paid public holidays and up to 5 unused annual leave days may carry over into the following year. [1]\n- Sick leave provides 10 paid days annually without requiring a medical certificate for absences of 2 consecutive days or fewer. [1]",
+      "retrieved_sources": [
+        "01_company_handbook_hr.pdf"
+      ],
+      "expected_source": "01_company_handbook_hr.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.958,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.21
+    },
+    {
+      "question": "What test coverage percentage is required before merging pull requests?",
+      "answer": "Based strictly on your uploaded documents (1 relevant excerpt):\n\n- Pull requests require at least 80 percent automated unit test coverage and two peer approvals from code owners before merging. [1]\n- Source Control & Pull Request Rules All production changes must land through feature branches and GitHub Pull Requests against main. [1]\n- NovaTech Systems \u00b7 Engineering Standards & Release Guide 1. [1]\n- Force pushes to protected branches are strictly disabled. [1]",
+      "retrieved_sources": [
+        "02_engineering_standards.pdf"
+      ],
+      "expected_source": "02_engineering_standards.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.974,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.09
+    },
+    {
+      "question": "What is the uptime SLA guarantee for Enterprise plan customers?",
+      "answer": "Based strictly on your uploaded documents (1 relevant excerpt):\n\n- Uptime SLA & Support Response Times Enterprise plans include a 99.95% monthly uptime SLA with 24/7 priority incident response within 15 minutes. [1]\n- Subscription Plans & Free Trial NovaTech Cloud offers three tiers: Starter ($0/month up to 3 seats and 500 documents), Team ($29/seat/month up to 10,000 documents with SSO), and Enterprise (custom annual pricing with unlimited workspaces and dedicated VPC hosting). [1]\n- NovaTech Cloud \u00b7 Product FAQ & Pricing Guide 1. [1]\n- New workspace teams receive a 14-day free trial with no credit card required. [1]",
+      "retrieved_sources": [
+        "03_product_faq_guide.pdf"
+      ],
+      "expected_source": "03_product_faq_guide.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.983,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.07
+    },
+    {
+      "question": "How long is the free trial period for new workspace teams?",
+      "answer": "Based strictly on your uploaded documents (1 relevant excerpt):\n\n- New workspace teams receive a 14-day free trial with no credit card required. [1]\n- Subscription Plans & Free Trial NovaTech Cloud offers three tiers: Starter ($0/month up to 3 seats and 500 documents), Team ($29/seat/month up to 10,000 documents with SSO), and Enterprise (custom annual pricing with unlimited workspaces and dedicated VPC hosting). [1]\n- NovaTech Cloud \u00b7 Product FAQ & Pricing Guide 1. [1]\n- Uptime SLA & Support Response Times Enterprise plans include a 99.95% monthly uptime SLA with 24/7 priority incident response within 15 minutes. [1]",
+      "retrieved_sources": [
+        "03_product_faq_guide.pdf"
+      ],
+      "expected_source": "03_product_faq_guide.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.983,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.14
+    },
+    {
+      "question": "How are customer documents encrypted at rest and in transit?",
+      "answer": "Based strictly on your uploaded documents (2 relevant excerpts):\n\n- Encryption & Key Management All customer data and uploaded documents are encrypted with AES-256 at rest and TLS 1.3 in transit. [1]\n- Customers may export all workspace documents, chat transcripts, and audit logs in JSON or Markdown format at any time. [2]\n- NovaTech Systems \u00b7 Information Security & NDA Policy 1. [1]\n- Encryption keys rotate automatically every 90 days via hardware security modules (HSM). [1]",
+      "retrieved_sources": [
+        "04_security_nda_policy.pdf",
+        "03_product_faq_guide.pdf"
+      ],
+      "expected_source": "04_security_nda_policy.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.976,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.05
+    },
+    {
+      "question": "Within how many hours must suspected security incidents be reported?",
+      "answer": "Based strictly on your uploaded documents (3 relevant excerpts):\n\n- Incident Reporting Protocol Employees and contractors must report any suspected security incidents, leaked credentials, or unauthorized. [1]\n- Automated security scans run nightly and any critical CVE must be patched within 48 hours. [2]\n- data access to the Security Response Team within 1 hour of discovery via the internal incident hotline or security portal. [3]\n- All P0 breaches trigger executive notification within 2 hours. [3]",
+      "retrieved_sources": [
+        "04_security_nda_policy.pdf",
+        "02_engineering_standards.pdf",
+        "04_security_nda_policy.pdf"
+      ],
+      "expected_source": "04_security_nda_policy.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.974,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.833,
+      "retrieval_ms": 1.11
+    },
+    {
+      "question": "When do new hires complete their first production bug-fix PR during onboarding?",
+      "answer": "Based strictly on your uploaded documents (2 relevant excerpts):\n\n- New hires complete their first production bug-fix pull request by the end of Week 2, verified with at least 80 percent test. [1]\n- NovaTech Systems \u00b7 30-Day New Hire Onboarding Roadmap 1. [1]\n- Week 1 \u00b7 Environment & Orientation Complete IT laptop provisioning, MFA setup, and security awareness training within the first 3 business days. [1]\n- Meet your assigned onboarding buddy, review the Engineering Standards handbook, and run the local development stack end-to-end by Day 5. [1]",
+      "retrieved_sources": [
+        "05_onboarding_roadmap.pdf",
+        "05_onboarding_roadmap.pdf"
+      ],
+      "expected_source": "05_onboarding_roadmap.pdf",
+      "abstained": false,
+      "should_abstain": false,
+      "faithfulness": 0.98,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.13
+    },
+    {
+      "question": "Who won the 1998 FIFA World Cup final and what was the score?",
+      "answer": "I could not find that information in the uploaded documents.\n\n_Hallucination guard activated: highest match score was `0.04`, below the grounding threshold of `0.16`. I do not answer from outside internet knowledge._",
+      "retrieved_sources": [
+        "04_security_nda_policy.pdf",
+        "05_onboarding_roadmap.pdf"
+      ],
+      "expected_source": null,
+      "abstained": true,
+      "should_abstain": true,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.04
+    },
+    {
+      "question": "Give me a recipe for spicy sourdough garlic bread.",
+      "answer": "I could not find that information in the uploaded documents.\n\n_Hallucination guard activated: highest match score was `0.07`, below the grounding threshold of `0.16`. I do not answer from outside internet knowledge._",
+      "retrieved_sources": [
+        "01_company_handbook_hr.pdf",
+        "01_company_handbook_hr.pdf"
+      ],
+      "expected_source": null,
+      "abstained": true,
+      "should_abstain": true,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "retrieval_ms": 1.03
+    }
+  ]
+}
