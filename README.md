@@ -9,7 +9,7 @@
 ## Live Links
 
 - **GitHub Repository:** [DURGAPRASADPASULA/code-a-nova-intellebot](https://github.com/DURGAPRASADPASULA/code-a-nova-intellebot)
-- **Hosted App:** _Updating after deployment_
+- **Hosted App:** [https://code-a-nova-intellebot-794417790257.asia-southeast1.run.app](https://code-a-nova-intellebot-794417790257.asia-southeast1.run.app)
 
 ---
 
