@@ -9,7 +9,7 @@
 ## Live Links
 
 - **Hosted App:** [https://code-a-nova-intellebot-794417790257.asia-southeast1.run.app](https://code-a-nova-intellebot-794417790257.asia-southeast1.run.app)
-- **GitHub Repository:** [DURGAPRASADPASULA/code-a-nova-intellebot](https://github.com/DURGAPRASADPASULA/code-a-nova-intellebot)
+- **GitHub Repository:** [DURGAPRASADPASULA/intellibot-rag-chatbot](https://github.com/DURGAPRASADPASULA/intellibot-rag-chatbot)
 - **RAGAS Evaluation Report:** [reports/ragas_report.md](reports/ragas_report.md)
 
 ---
@@ -55,7 +55,7 @@ flowchart LR
 ## Project Structure
 
 ```text
-code-a-nova-intellebot/
+intellibot-rag-chatbot/
 ├── app.py                        # Streamlit conversational UI (Chat, Docs, RAGAS Evaluation)
 ├── requirements.txt              # Full stack dependencies (LangChain, ChromaDB, SentenceTransformers, RAGAS)
 ├── requirements-cloud.txt        # Lightweight runtime dependencies for fast cloud hosting (<250 MiB)
@@ -99,8 +99,8 @@ code-a-nova-intellebot/
 ## Quick Start (Local)
 
 ```bash
-git clone https://github.com/DURGAPRASADPASULA/code-a-nova-intellebot.git
-cd code-a-nova-intellebot
+git clone https://github.com/DURGAPRASADPASULA/intellibot-rag-chatbot.git
+cd intellibot-rag-chatbot
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
